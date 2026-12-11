@@ -7,7 +7,7 @@ runs(server3, ssh).
 runs(server4, http).
 runs(server4, ssh).
 
-% Facts: insecure(Service) - services that send data unencrypted
+% Facts: insecure(Service) services that send data unencrypted
 insecure(ftp).
 insecure(telnet).
 insecure(http).
